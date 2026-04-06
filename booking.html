@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>حجز موعد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="services.html">خدماتنا والوسائط</a>
+        <a href="booking.html">حجز موعد</a>
+    </nav>
+
+    <section class="form-container">
+        <h2>نموذج تسجيل بيانات المريض</h2>
+        <form>
+            <label>اسم المريض:</label>
+            <input type="text" placeholder="الاسم ثلاثي" required>
+
+            <label>رقم الهوية / الإقامة:</label>
+            <input type="number" required>
+
+            <label>القسم المطلوب:</label>
+            <select style="width: 100%; padding: 10px; margin: 10px 0;">
+                <option>عيادة الباطنية</option>
+                <option>عيادة الأسنان</option>
+                <option>العيون</option>
+            </select>
+
+            <label>تاريخ الموعد:</label>
+            <input type="date" required>
+
+            <button type="submit">تأكيد الحجز</button>
+        </form>
+    </section>
+</body>
+</html>
